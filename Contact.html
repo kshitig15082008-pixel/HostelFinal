@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Greenfield College</title>
+    <link rel="stylesheet" href="college.css">
+    <script src="validate.js"></script>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <a href="Home_index.html" class="logo">Greenfield College of Arts and Science</a>
+            <p>Learn. Grow. Lead.</p>
+        </header>
+
+        <nav>
+            <a href="Home_index.html">Home</a>
+            <a href="About_Us.html">About Us</a>
+            <a href="Academics.html">Academics</a>
+            <a href="Campus_Facilities.html">Facilities</a>
+            <a href="Faculty.html">Faculty</a>
+            <a href="Admissions.html">Admissions</a>
+            <a href="Notices-Events.html">Notices</a>
+            <a href="student-life.html">Student Life</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="Contact.html" class="active">Contact</a>
+        </nav>
+
+        <main>
+            <h1>Contact Us</h1>
+
+            <h2>Our Address</h2>
+            <p>Greenfield College of Arts and Science<br>
+            12 College Road, Green Valley<br>
+            Dehradun, Uttarakhand - 248001</p>
+            <p><strong>Phone:</strong> +91 135 000 0000<br>
+            <strong>Email:</strong> info@greenfieldcollege.example<br>
+            <strong>Office Hours:</strong> Monday to Saturday, 9:00 AM to 4:00 PM</p>
+
+            <h2>Enquiry Form</h2>
+            <p>Fields marked with * are required.</p>
+            <div id="successMessage" class="success"></div>
+            <form id="enquiryForm" onsubmit="return validateForm();">
+
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname">
+                <span class="error" id="err-name"></span>
+
+                <label for="email">Email *</label>
+                <input type="text" id="email" name="email">
+                <span class="error" id="err-email"></span>
+
+                <label for="phone">Phone Number (10 digits) *</label>
+                <input type="text" id="phone" name="phone" maxlength="10">
+                <span class="error" id="err-phone"></span>
+
+                <label for="programme">Programme of Interest *</label>
+                <select id="programme" name="programme">
+                    <option value="">-- Select a programme --</option>
+                    <option value="B.Sc. Computer Science">B.Sc. Computer Science</option>
+                    <option value="BCA">BCA</option>
+                    <option value="B.Com">B.Com</option>
+                    <option value="BBA">BBA</option>
+                    <option value="B.Sc. Physics">B.Sc. Physics</option>
+                    <option value="BA English">BA English</option>
+                    <option value="M.Sc. Computer Science">M.Sc. Computer Science</option>
+                    <option value="M.Com">M.Com</option>
+                </select>
+                <span class="error" id="err-programme"></span>
+
+                <label>Preferred Contact Method</label>
+                <div>
+                    <input type="radio" name="contact" value="phone" checked> Phone
+                    <input type="radio" name="contact" value="email"> Email
+                </div>
+
+                <label for="message">Your Message *</label>
+                <textarea id="message" name="message" rows="5" cols="40"></textarea>
+                <span class="error" id="err-message"></span>
+
+                <div class="buttons">
+                    <input type="submit" value="Submit Enquiry">
+                    <input type="reset" value="Reset">
+                </div>
+            </form>
+            <p><a class="back" href="Home_index.html">&larr; Back to Home</a></p>
+        </main>
+
+        <footer>
+            <p><strong>Greenfield College of Arts and Science</strong></p>
+            <p>12 College Road, Green Valley, Dehradun, Uttarakhand - 248001</p>
+            <p>Phone: +91 135 000 0000 | Email: info@greenfieldcollege.example</p>
+            <p>&copy; 2027 Greenfield College. All rights reserved.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
