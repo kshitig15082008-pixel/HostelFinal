@@ -52,8 +52,6 @@ Other features: navigation menu on every page, "Back to Home" link, footer with 
 - [x] All 10 pages created
 - [x] Responsive layout
 - [x] Enquiry form validation
-- [ ] Replace sample content with real college details
-- [ ] Add real campus photos to the gallery
 - [ ] Final testing on mobile and desktop
 
-_Last updated: [date]_
+_Last updated: [16/12/26]_
