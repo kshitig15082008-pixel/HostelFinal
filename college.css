@@ -1,4 +1,3 @@
-/* ===== General ===== */
 * {
     box-sizing: border-box;
 }
@@ -21,7 +20,6 @@ body {
     box-shadow: 0 3px 6px gray;
 }
 
-/* ===== Header ===== */
 header {
     background-color: #1b5e3b;
     color: white;
@@ -44,7 +42,6 @@ header p {
     text-decoration: underline;
 }
 
-/* ===== Navigation ===== */
 nav {
     display: flex;
     flex-wrap: wrap;
@@ -70,7 +67,6 @@ nav a.active {
     color: #222222;
 }
 
-/* ===== Main content ===== */
 main {
     padding: 25px;
     min-height: 400px;
@@ -120,7 +116,6 @@ a:hover {
     color: #222222;
 }
 
-/* ===== Cards (grid) ===== */
 .cards {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -138,7 +133,6 @@ a:hover {
     background-color: #fff7e6;
 }
 
-/* ===== Notice box ===== */
 .notice {
     background-color: #fff7e6;
     border-left: 6px solid #f5a623;
@@ -146,7 +140,6 @@ a:hover {
     margin: 15px 0;
 }
 
-/* ===== Tables ===== */
 .scroll {
     overflow: auto;
 }
@@ -175,7 +168,6 @@ tr:hover {
     background-color: #fff7e6;
 }
 
-/* ===== Gallery (grid) ===== */
 .gallery {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -219,7 +211,6 @@ tr:hover {
     background-color: #f0f7f3;
 }
 
-/* ===== Form ===== */
 form {
     max-width: 550px;
     background-color: #f0f7f3;
@@ -273,7 +264,6 @@ input[type="submit"]:hover, input[type="reset"]:hover {
     font-weight: bold;
 }
 
-/* ===== Footer ===== */
 footer {
     background-color: #14466c;
     color: white;
@@ -285,7 +275,6 @@ footer p {
     margin: 4px 0;
 }
 
-/* ===== Tablet ===== */
 @media screen and (max-width: 900px) {
     .cards {
         grid-template-columns: 1fr 1fr;
@@ -295,7 +284,6 @@ footer p {
     }
 }
 
-/* ===== Mobile ===== */
 @media screen and (max-width: 600px) {
     body {
         padding: 8px;
